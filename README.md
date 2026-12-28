@@ -1,0 +1,73 @@
+# Offshore wind to hydrogen: water-aware dispatch
+
+How much hydrogen can a small offshore plant produce when desalination and electrolysis must share variable wind power? This independent educational linear program schedules electrolysis, desalination, water storage and wind curtailment.
+
+**All inputs are invented for illustration, not measurements.** This is not a reproduction or validation of a thesis, a real offshore plant, or a design recommendation. There are no costs or revenue in the objective; output is not an estimate of profit.
+
+## Run
+
+Requires Python 3.10+ and SciPy/NumPy. In an Anaconda environment or a Python virtual environment:
+
+```bash
+python -m pip install -r requirements.txt
+python example.py
+python -m unittest discover -s tests -v
+```
+
+The optimization uses SciPy's `linprog(method="highs")`, appropriate for this continuous linear program. Edit `example.py` to explore a different synthetic scenario. The model accepts a `Scenario` and returns a total plus period-by-period values; `tests/test_model.py` includes a storage comparison.
+
+### MATLAB interface
+
+The files in `matlab/` call the **same Python/SciPy HiGHS model** through MATLAB's Python interface. This is an integration example, not an independent MATLAB implementation or an independent solver validation. It requires a MATLAB-compatible Python environment with this project's dependencies installed. Select that environment with `pyenv` before Python is loaded if MATLAB does not choose it automatically. All nine fields in `matlab/run_example.m`, including initial inventory, are required by the MATLAB wrapper; Python checks the inputs.
+
+On the tested Mac, from the project root:
+
+```bash
+OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
+  /Applications/MATLAB_R2026b.app/bin/matlab -singleCompThread -batch "addpath('matlab'); test_integration"
+```
+
+The check runs the same four-period example, verifies its analytic bound, balances, capacities and invalid-input handling, and checks a separate water-storage case. MATLAB R2026b was available, but its Optimization Toolbox was not installed; no MATLAB optimizer was used. MATLAB commercial-use rights have not been verified and depend on the user's own license.
+
+## Model and units
+
+Each period has a wind supply in MW and a duration in hours. Electrolyzer load and curtailment are MW; desalination is m³/hour. At every step:
+
+```text
+wind MW = electrolyzer MW + desalination m³/h × electricity kWh/m³ / 1000 + curtailment MW
+hydrogen kg = electrolyzer MW × duration h × hydrogen yield kg/MWh
+end water m³ = start water m³ + desalination m³/h × duration h − hydrogen kg × water m³/kg
+```
+
+Maximize total hydrogen across the horizon subject to electrolyzer, desalination and water-tank capacities and nonnegative flows. The final tank inventory must equal the initial inventory, so there is no net consumption of initial water; initial inventory may still be used earlier and replenished later. No grid import or water discharge is modeled. Power and flow are constant within each period. The LP can have multiple equally optimal schedules; the reported schedule is one optimum, not necessarily the only one. The implementation uses dense matrices and is intended for small educational cases, not long time series.
+
+The synthetic four one-hour periods use wind of 4, 8, 2 and 6 MW, a 5 MW electrolyzer, a yield of 20 kg/MWh, water consumption of 0.01 m³/kg, desalination capacity of 1.5 m³/h at 5 kWh/m³ and a 1 m³ tank initially empty. These inputs are assumptions, not thesis data. They are intentionally simple and are not calibrated.
+
+For these inputs, the example yields approximately **319.92 kg of hydrogen** across four hours. This is a solver result for the synthetic scenario, not a measured or validated performance estimate.
+
+The model omits startup, minimum load, ramps, conversion efficiency variation, seawater intake, brine disposal, water losses, treatment beyond the aggregate coefficient, degradation, offshore transmission, hydrogen compression/storage, reliability, environmental impacts and costs. Thus it cannot establish engineering feasibility or economic viability.
+
+## Credits and reference audit
+
+**Research inspiration:** Alejandro Aranda Marquez, *Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry*, master's thesis, Université de Liège and Universidad Politécnica de Madrid, 2025. [Institutional record](https://matheo.uliege.be/handle/2268.2/25049). Thanks to the author and institutions for their contribution.
+
+The institutional record was consulted for attribution and broad subject matter only; no thesis text, code, figures, data, model or results are reproduced. The equations, example values and code here are independently formulated. The user's [pipeline-versus-onsite project](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany) informed the approachable project presentation, not the numerical results or code. Project contributor: [Rajat Kumar](https://orcid.org/0009-0009-8115-8099).
+
+### Software acknowledgments
+
+The model and tests were run on macOS 27.3 with the following tools:
+
+| Software | Role | Verified version |
+|---|---|---|
+| [Python](https://www.python.org/) | Programming language and standard-library `unittest` runner; Anaconda-packaged distribution | 3.14.6 |
+| [NumPy](https://numpy.org/) | Numerical arrays and LP matrices | 2.4.6 |
+| [SciPy](https://scipy.org/) | `linprog` optimization interface | 1.18.0 |
+| [HiGHS](https://highs.dev/) | Linear-programming solver called through SciPy | Bundled version not verified |
+| [MATLAB](https://www.mathworks.com/products/matlab.html) | Interface and integration checks calling the Python model, not an independent optimizer | R2026b (26.2.0.3386108) |
+| GNU Bash | Shell for running checks | 3.2.57 |
+| [curl](https://curl.se/) | Checked the institutional reference metadata | 8.21.0 |
+| [GitHub Copilot](https://github.com/features/copilot) | AI assistance in drafting the code and documentation | Not recorded |
+
+These are acknowledgments of tools, not claims that their maintainers contributed to this project. Third-party software remains subject to its own licenses.
+
+**License:** Original project code is available under the [MIT License](LICENSE), copyright Rajat Kumar. This does not grant rights to the referenced thesis or third-party dependencies, which retain their own terms.
