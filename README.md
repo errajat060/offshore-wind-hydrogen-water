@@ -1,4 +1,4 @@
-# Offshore wind to hydrogen: water-aware dispatch
+# Can an offshore wind plant make hydrogen and its own water?
 
 **Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
 
@@ -126,14 +126,14 @@ These are acknowledgments of tools, not claims that their maintainers contribute
 
 ## The other small models in this series
 
-- [How does compressed hydrogen warm during vessel refueling?](https://github.com/errajat060/compressed-hydrogen-bunkering)
-- [Hydrogen direct reduction: a simplified balance](https://github.com/errajat060/hydrogen-dri-steel-balance)
-- [Solar–hydrogen microgrid sizing](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
-- [Electrolyzer waste heat for district energy](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
+- [Why does a hydrogen vessel get hot when it is filled?](https://github.com/errajat060/compressed-hydrogen-bunkering)
+- [How much electricity does iron from hydrogen need?](https://github.com/errajat060/hydrogen-dri-steel-balance)
+- [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
+- [Can the waste heat of an electrolyzer warm homes?](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
 
 ## How to cite
 
-R. Kumar, "Offshore wind to hydrogen: water-aware dispatch," 2026. [Online]. Available: https://github.com/errajat060/offshore-wind-hydrogen-water
+R. Kumar, "Can an offshore wind plant make hydrogen and its own water?," 2026. [Online]. Available: https://github.com/errajat060/offshore-wind-hydrogen-water
 
 Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
 
