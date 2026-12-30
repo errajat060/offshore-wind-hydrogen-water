@@ -1,5 +1,13 @@
 # Offshore wind to hydrogen: water-aware dispatch
 
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+[![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](model.py)
+[![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](requirements.txt)
+[![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)](requirements.txt)
+[![Solver: HiGHS](https://img.shields.io/badge/solver-HiGHS-2e7d32)](https://highs.dev)
+[![MATLAB interface](https://img.shields.io/badge/MATLAB%20interface-e16737)](matlab)
+
 How much hydrogen can a small offshore plant produce when desalination and electrolysis must share variable wind power? This independent educational linear program schedules electrolysis, desalination, water storage and wind curtailment.
 
 **All inputs are invented for illustration, not measurements.** This is not a reproduction or validation of a thesis, a real offshore plant, or a design recommendation. There are no costs or revenue in the objective; output is not an estimate of profit.
