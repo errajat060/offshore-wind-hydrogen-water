@@ -19,7 +19,7 @@
 
 How much hydrogen can a small offshore plant produce when desalination and electrolysis must share variable wind power? This independent educational linear program schedules electrolysis, desalination, water storage and wind curtailment.
 
-**All inputs are invented for illustration, not measurements.** This is not a reproduction or validation of a thesis, a real offshore plant, or a design recommendation. There are no costs or revenue in the objective; output is not an estimate of profit.
+**All inputs are invented for illustration, not measurements.** This is not a reproduction or validation of a published study, a real offshore plant, or a design recommendation. There are no costs or revenue in the objective; output is not an estimate of profit.
 
 ![Animated chart: wind power, electrolyzer power, water made and water stored in four hours](figures/animation.gif)
 
@@ -92,7 +92,7 @@ end water m³ = start water m³ + desalination m³/h × duration h − hydrogen 
 
 Maximize total hydrogen across the horizon subject to electrolyzer, desalination and water-tank capacities and nonnegative flows. The final tank inventory must equal the initial inventory, so there is no net consumption of initial water; initial inventory may still be used earlier and replenished later. No grid import or water discharge is modeled. Power and flow are constant within each period. The LP can have multiple equally optimal schedules; the reported schedule is one optimum, not necessarily the only one. The implementation uses dense matrices and is intended for small educational cases, not long time series.
 
-The synthetic four one-hour periods use wind of 4, 8, 2 and 6 MW, a 5 MW electrolyzer, a yield of 20 kg/MWh, water consumption of 0.01 m³/kg, desalination capacity of 1.5 m³/h at 5 kWh/m³ and a 1 m³ tank initially empty. These inputs are assumptions, not thesis data. They are intentionally simple and are not calibrated.
+The synthetic four one-hour periods use wind of 4, 8, 2 and 6 MW, a 5 MW electrolyzer, a yield of 20 kg/MWh, water consumption of 0.01 m³/kg, desalination capacity of 1.5 m³/h at 5 kWh/m³ and a 1 m³ tank initially empty. These inputs are assumptions, not taken from the source. They are intentionally simple and are not calibrated.
 
 For these inputs, the example yields approximately **319.92 kg of hydrogen** across four hours. This is a solver result for the synthetic scenario, not a measured or validated performance estimate.
 
@@ -100,9 +100,9 @@ The model omits startup, minimum load, ramps, conversion efficiency variation, s
 
 ## Where the question comes from
 
-**Research inspiration:** Alejandro Aranda Marquez, *Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry*, master's thesis, Université de Liège and Universidad Politécnica de Madrid, 2025. [Institutional record](https://matheo.uliege.be/handle/2268.2/25049). Thanks to the author and institutions for their contribution.
+**Topic source:** Alejandro Aranda Marquez, *Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry*, Université de Liège and Universidad Politécnica de Madrid, 2025. [Institutional record](https://matheo.uliege.be/handle/2268.2/25049). Thanks to the author and institutions for their contribution.
 
-The institutional record was consulted for attribution and broad subject matter only; no thesis text, code, figures, data, model or results are reproduced. The equations, example values and code here are independently formulated. My [pipeline-versus-onsite project](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany) informed the approachable project presentation, not the numerical results or code. Project contributor: [Rajat Kumar](https://orcid.org/0009-0009-8115-8099).
+The institutional record was consulted for attribution and broad subject matter only; no source text, code, figures, data, model or results are reproduced. The equations, example values and code here are independently formulated. My [pipeline-versus-onsite project](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany) informed the approachable project presentation, not the numerical results or code. Project contributor: [Rajat Kumar](https://orcid.org/0009-0009-8115-8099).
 
 ### Software acknowledgments
 
@@ -136,4 +136,4 @@ These are acknowledgments of tools, not claims that their maintainers contribute
 
 ## Licence
 
-Original project code is available under the [MIT License](LICENSE), copyright Rajat Kumar. This does not grant rights to the referenced thesis or third-party dependencies, which retain their own terms.
+Original project code is available under the [MIT License](LICENSE), copyright Rajat Kumar. This does not grant rights to the referenced source or third-party dependencies, which retain their own terms.
