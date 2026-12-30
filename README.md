@@ -131,12 +131,6 @@ These are acknowledgments of tools, not claims that their maintainers contribute
 - [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
 - [Can the waste heat of an electrolyzer warm homes?](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
 
-## How to cite
-
-R. Kumar, "Can an offshore wind plant make hydrogen and its own water?," 2026. [Online]. Available: https://github.com/errajat060/offshore-wind-hydrogen-water
-
-Author: Rajat Kumar, ORCID [0009-0009-8115-8099](https://orcid.org/0009-0009-8115-8099). You can also use the **Cite this repository** button on the right of the GitHub page.
-
 ## Licence
 
 Original project code is available under the [MIT License](LICENSE), copyright Rajat Kumar. This does not grant rights to the referenced thesis or third-party dependencies, which retain their own terms.
