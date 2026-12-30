@@ -8,7 +8,7 @@
 [![Paper: PDF](https://img.shields.io/badge/paper-PDF-b31b1b)](paper/paper.pdf)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
-[![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+[![Portfolio](https://img.shields.io/badge/portfolio-14%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
 
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](model.py)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](requirements.txt)
@@ -23,6 +23,8 @@ How much hydrogen can a small offshore plant produce when desalination and elect
 ![Animated chart: wind power, electrolyzer power, water made and water stored in four hours](figures/animation.gif)
 
 *`python animate.py` draws this figure from the model. It needs Matplotlib.*
+
+**Skills shown here:** linear programming with SciPy and HiGHS, scheduling with water storage and wind curtailment, calling a Python model from MATLAB, automated tests.
 
 ## New to the topic? Start here
 
