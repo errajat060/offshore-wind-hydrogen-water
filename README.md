@@ -1,7 +1,15 @@
 # Offshore wind to hydrogen: water-aware dispatch
 
+**Rajat Kumar**, M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg
+
+**Portfolio and contact:** [Energy modelling projects](https://github.com/errajat060/energy-modelling-projects) · [LinkedIn](https://www.linkedin.com/in/rajat-k-914028201/) · [ResearchGate](https://www.researchgate.net/profile/Rajat-Kumar-88) · [ORCID](https://orcid.org/0009-0009-8115-8099)
+
+[![Tests](https://github.com/errajat060/offshore-wind-hydrogen-water/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/offshore-wind-hydrogen-water/actions/workflows/tests.yml)
 [![Licence: MIT](https://img.shields.io/badge/licence-MIT-green)](LICENSE)
+[![Cite this work](https://img.shields.io/badge/cite-CITATION.cff-blue)](CITATION.cff)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0009--8115--8099-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0009-8115-8099)
 [![Portfolio](https://img.shields.io/badge/portfolio-12%20projects-1f5fa8)](https://github.com/errajat060/energy-modelling-projects)
+
 [![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)](model.py)
 [![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)](requirements.txt)
 [![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?logo=scipy&logoColor=white)](requirements.txt)
@@ -12,7 +20,33 @@ How much hydrogen can a small offshore plant produce when desalination and elect
 
 **All inputs are invented for illustration, not measurements.** This is not a reproduction or validation of a thesis, a real offshore plant, or a design recommendation. There are no costs or revenue in the objective; output is not an estimate of profit.
 
-## Run
+## New to the topic? Start here
+
+An electrolyzer at sea needs power and pure water, and making pure water from seawater also takes power. This model shares the wind power between both and uses a small tank to store water for later.
+
+**Guess first:** Which needs more of the wind power here: the electrolyzer or the desalination?
+
+<details>
+<summary>Show the answer</summary>
+
+The electrolyzer, by far. In the first hour of the example it takes 3.996 of the 4 MW. Desalination needs very little power, but without its water there is no hydrogen.
+
+</details>
+
+## Results
+
+| Hour | Wind, MW | Electrolyzer, MW | Desalination, m³/h | Water in the tank at the end, m³ | Unused wind, MW |
+|---:|---:|---:|---:|---:|---:|
+| 1 | 4 | 3.996 | 0.799 | 0 | 0 |
+| 2 | 8 | 5.000 | 1.400 | 0.4 | 2.993 |
+| 3 | 2 | 2.000 | 0 | 0 | 0 |
+| 4 | 6 | 5.000 | 1.000 | 0 | 0.995 |
+
+The plant makes 319.9 kg of hydrogen. In the windy second hour it stores water, so in the weak third hour all the wind power can go to the electrolyzer.
+
+These numbers come from the example in this repository, not from a real plant.
+
+## Run it
 
 Requires Python 3.10+ and SciPy/NumPy. In an Anaconda environment or a Python virtual environment:
 
@@ -55,7 +89,7 @@ For these inputs, the example yields approximately **319.92 kg of hydrogen** acr
 
 The model omits startup, minimum load, ramps, conversion efficiency variation, seawater intake, brine disposal, water losses, treatment beyond the aggregate coefficient, degradation, offshore transmission, hydrogen compression/storage, reliability, environmental impacts and costs. Thus it cannot establish engineering feasibility or economic viability.
 
-## Credits and reference audit
+## Where the question comes from
 
 **Research inspiration:** Alejandro Aranda Marquez, *Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry*, master's thesis, Université de Liège and Universidad Politécnica de Madrid, 2025. [Institutional record](https://matheo.uliege.be/handle/2268.2/25049). Thanks to the author and institutions for their contribution.
 
@@ -78,4 +112,19 @@ The model and tests were run on macOS 27.3 with the following tools:
 
 These are acknowledgments of tools, not claims that their maintainers contributed to this project. Third-party software remains subject to its own licenses.
 
-**License:** Original project code is available under the [MIT License](LICENSE), copyright Rajat Kumar. This does not grant rights to the referenced thesis or third-party dependencies, which retain their own terms.
+## Limits
+
+- All inputs are made up, and only four hours are modelled.
+- No costs, start-up, minimum load, brine disposal or hydrogen storage.
+- The MATLAB files call the Python model, so they are not an independent check.
+
+## The other small models in this series
+
+- [How does compressed hydrogen warm during vessel refueling?](https://github.com/errajat060/compressed-hydrogen-bunkering)
+- [Hydrogen direct reduction: a simplified balance](https://github.com/errajat060/hydrogen-dri-steel-balance)
+- [Solar–hydrogen microgrid sizing](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
+- [Electrolyzer waste heat for district energy](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
+
+## Licence
+
+Original project code is available under the [MIT License](LICENSE), copyright Rajat Kumar. This does not grant rights to the referenced thesis or third-party dependencies, which retain their own terms.
