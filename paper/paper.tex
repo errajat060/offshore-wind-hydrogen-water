@@ -1,0 +1,45 @@
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[T1]{fontenc}\usepackage[utf8]{inputenc}\usepackage{newtxtext,newtxmath,microtype,amsmath,booktabs,graphicx,textcomp,xcolor,listings,xurl,adjustbox,cite,placeins}
+\usepackage[hidelinks]{hyperref}\hypersetup{pdftitle={Can an offshore wind plant make hydrogen and its own water?},pdfauthor={Rajat Kumar}}\urlstyle{same}
+\lstset{basicstyle=\ttfamily\scriptsize,breaklines=true,columns=fullflexible,keepspaces=true,frame=single,rulecolor=\color{gray!50},commentstyle=\color{gray!80!black},upquote=true,showstringspaces=false}
+\emergencystretch=1.5em
+\title{Can an offshore wind plant make hydrogen and its own water?}
+\author{\IEEEauthorblockN{Rajat Kumar}\IEEEauthorblockA{M.Sc. student in Power Engineering\\Brandenburg University of Technology Cottbus-Senftenberg, Germany\\\url{https://github.com/errajat060/offshore-wind-hydrogen-water}\\30 December 2026}}
+\begin{document}\maketitle
+\begin{abstract}An electrolyzer at sea needs power and pure water, and the water has to be made from seawater. A linear program shares the wind power between both for four hours of changing wind. The plant makes 320 kg of hydrogen. Desalination needs only about 0.1 \% of the power that the electrolyzer uses, but its size can limit the plant: with 0.8 m\textsuperscript{3}/h, a water tank of 1 m\textsuperscript{3} raises the output from 280 to 300 kg.\end{abstract}
+\begin{IEEEkeywords}offshore wind, electrolyzer, desalination, water storage, linear programming\end{IEEEkeywords}
+\begingroup\renewcommand\thefootnote{}\footnotetext{Independent short paper on a small educational model, not peer reviewed and not a publication of any university. The author of the thesis \cite{thesis} was not involved and has not reviewed it. AI tools helped with code and text.}\endgroup
+
+\section{Introduction}
+Hydrogen can be made at sea, next to the wind turbines. Aranda Marquez \cite{thesis} evaluates the requirements for such electrolyzers. One of them is water. This paper asks how a plant should share its wind power between electrolysis and desalination, and when a water tank helps. Only the topic comes from the thesis; the numbers are invented to show the method.
+\section{Method}
+In every hour $t$ the wind power $W_t$ is split into electrolyzer power $e_t$, desalination and unused power $c_t$. The model maximizes the hydrogen
+\begin{equation} \max \sum_t 20\, e_t \quad \mathrm{(kg,\ } e_t \mathrm{\ in\ MW)} \end{equation}
+with the limits
+\begin{align} W_t &= e_t + 0.005\, w_t + c_t, \\ s_t &= s_{t-1} + w_t - 0.01 \cdot 20\, e_t, \end{align}
+where $w_t$ is the water made in m\textsuperscript{3}/h and $s_t$ the content of the tank. The tank must end as full as it started. The wind is 4, 8, 2 and 6 MW. The electrolyzer has 5 MW, desalination 1.5 m\textsuperscript{3}/h at 5 kWh/m\textsuperscript{3}, the tank 1 m\textsuperscript{3}. All values are assumptions. The program is solved with HiGHS \cite{highs}.
+\section{Results and Discussion}
+\begin{figure}[t]\centering\includegraphics[width=\columnwidth]{figure.png}\caption{Use of the wind power, and hydrogen against the size of the desalination unit.}\end{figure}
+\begin{table}[t]\centering\caption{Hydrogen in four hours, kg}\footnotesize\begin{adjustbox}{max width=\columnwidth}\begin{tabular}{rrr}\toprule desalination, m\textsuperscript{3}/h & without tank & with 1 m\textsuperscript{3} tank \\ \midrule 0.2 & 80.0 & 80.0 \\ 0.4 & 160.0 & 160.0 \\ 0.6 & 220.0 & 240.0 \\ 0.8 & 279.9 & 299.9 \\ 1.0 & 319.9 & 319.9 \\ 1.5 & 319.9 & 319.9 \\ \bottomrule\end{tabular}\end{adjustbox}\end{table}
+The base case makes 319.9 kg. The electrolyzer is full in hours 2 and 4, and 4.0 MWh of wind stay unused there (Fig.~1). A larger electrolyzer would use them.
+
+One kilogram of hydrogen needs 50 kWh in the electrolyzer and 0.05 kWh for its water. Power for desalination is therefore not the problem. Its capacity is. Below 1 m\textsuperscript{3}/h the water limits the output (Table~I).
+
+The tank helps only in between. With 0.8 m\textsuperscript{3}/h it stores water in the weak hour and gives 20 kg more. With 0.4 m\textsuperscript{3}/h the unit runs all the time and there is nothing to store. From 1 m\textsuperscript{3}/h the unit can follow the electrolyzer without a tank, and the tank then adds only 0.04 kg.
+\section{Verification}
+The tests check the power and water balance of every hour, a case in which the tank has to shift water, and wrong inputs. The MATLAB files call the Python model and are therefore not an independent check. Several plans can give the same amount of hydrogen; the solver reports one of them.
+\section{Limitations}
+Only four invented hours are modelled. Costs, start-up, minimum load, seawater intake, brine, compression and storage of hydrogen are missing. The size of a real plant cannot be derived from these numbers.
+\section{Conclusion}
+In this example the energy for water is negligible, but the size of the desalination unit is not. Either the unit can follow the electrolyzer at full load, or a small tank has to cover the difference. The next step is a year of measured wind data.
+\section*{Code and Data}
+All code and inputs are in the repository named above under the MIT licence. Software: Python with NumPy, SciPy (HiGHS) and Matplotlib.
+\section*{Acknowledgment}
+Thank you to the author of the thesis for making it public. All rights to it stay with its owner.
+\begin{thebibliography}{9}
+\bibitem{thesis} A. Aranda Marquez, ``Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry,'' M.S. thesis, Université de Liège and Universidad Politécnica de Madrid, 2025. [Online]. Available: \url{https://matheo.uliege.be/handle/2268.2/25049}
+\bibitem{highs} Q. Huangfu and J. A. J. Hall, ``Parallelizing the dual revised simplex method,'' \textit{Mathematical Programming Computation}, vol. 10, no. 1, pp. 119--142, 2018, doi: \href{https://doi.org/10.1007/s12532-017-0130-5}{\nolinkurl{10.1007/s12532-017-0130-5}}.
+\end{thebibliography}
+\clearpage\onecolumn\appendices
+\section{Model in Python}\lstinputlisting{../model.py}
+\end{document}
