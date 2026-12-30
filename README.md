@@ -20,6 +20,10 @@ How much hydrogen can a small offshore plant produce when desalination and elect
 
 **All inputs are invented for illustration, not measurements.** This is not a reproduction or validation of a thesis, a real offshore plant, or a design recommendation. There are no costs or revenue in the objective; output is not an estimate of profit.
 
+![Animated chart: wind power, electrolyzer power, water made and water stored in four hours](figures/animation.gif)
+
+*`python animate.py` draws this figure from the model. It needs Matplotlib.*
+
 ## New to the topic? Start here
 
 An electrolyzer at sea needs power and pure water, and making pure water from seawater also takes power. This model shares the wind power between both and uses a small tank to store water for later.
@@ -93,7 +97,7 @@ The model omits startup, minimum load, ramps, conversion efficiency variation, s
 
 **Research inspiration:** Alejandro Aranda Marquez, *Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry*, master's thesis, Université de Liège and Universidad Politécnica de Madrid, 2025. [Institutional record](https://matheo.uliege.be/handle/2268.2/25049). Thanks to the author and institutions for their contribution.
 
-The institutional record was consulted for attribution and broad subject matter only; no thesis text, code, figures, data, model or results are reproduced. The equations, example values and code here are independently formulated. The user's [pipeline-versus-onsite project](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany) informed the approachable project presentation, not the numerical results or code. Project contributor: [Rajat Kumar](https://orcid.org/0009-0009-8115-8099).
+The institutional record was consulted for attribution and broad subject matter only; no thesis text, code, figures, data, model or results are reproduced. The equations, example values and code here are independently formulated. My [pipeline-versus-onsite project](https://github.com/errajat060/hydrogen-pipeline-vs-onsite-germany) informed the approachable project presentation, not the numerical results or code. Project contributor: [Rajat Kumar](https://orcid.org/0009-0009-8115-8099).
 
 ### Software acknowledgments
 

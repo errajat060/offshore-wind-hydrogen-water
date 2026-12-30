@@ -12,7 +12,9 @@ def study():
     d, tanks = [round(.1*k, 1) for k in range(2, 17)], [round(.1*k, 1) for k in range(0, 9)]
     val = [[run(a, b)['hydrogen_kg'] for b in tanks] for a in d]
     dry, wet = run(.8, 0)['hydrogen_kg'], run(.8, 1)['hydrogen_kg']; lost = sum(p['curtailment_mw'] for p in q)
-    return dict(repo='offshore-wind-hydrogen-water', title='Can an offshore wind plant make hydrogen and its own water?',
+    return dict(repo='offshore-wind-hydrogen-water', thanks='Thank you to the author. I took only the topic from this thesis. The model, the numbers and the text here are my own.',
+      refs=[('Alejandro Aranda Marquez', 'Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry', 'Master&#39;s thesis, Université de Liège and Universidad Politécnica de Madrid, 2025', 'https://matheo.uliege.be/handle/2268.2/25049')],
+      title='Can an offshore wind plant make hydrogen and its own water?',
       lead='An electrolyzer at sea needs power and pure water. The water has to be made from seawater first, and that takes power too. My model decides hour by hour how to share the wind.',
       guess=('which needs more of the wind power: the electrolyzer or the desalination?', f'The electrolyzer. In the first hour it takes {q[0]["electrolyzer_mw"]:.3f} of the 4 MW. Desalination needs very little, but without water nothing runs.'),
       chapters=[dict(h=f'Four hours of wind make {r["hydrogen_kg"]:.0f} kg of hydrogen', t=f'The electrolyzer can use 5 MW at most. In the windy hours 2 and 4 a total of {lost:.1f} MWh stays unused, because the electrolyzer is already full.', x='', y='MW', yr=[0, 9.5], bar=1, dec=1, traces=[bars('Wind', hours, [p['wind_mw'] for p in q]), bars('Electrolyzer', hours, [p['electrolyzer_mw'] for p in q]), bars('Unused wind', hours, [p['curtailment_mw'] for p in q])]),
