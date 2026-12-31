@@ -142,6 +142,11 @@ These are acknowledgments of tools, not claims that their maintainers contribute
 - [How big must a solar and hydrogen island grid be?](https://github.com/errajat060/solar-hydrogen-microgrid-sizing)
 - [Can the waste heat of an electrolyzer warm homes?](https://github.com/errajat060/electrolyzer-waste-heat-district-energy)
 
+## Questions and thanks
+
+- **A question or a mistake?** [Open an issue](https://github.com/errajat060/offshore-wind-hydrogen-water/issues/new) or [write to me from my website](https://errajat060.github.io/energy-modelling-projects/#write).
+- **Was it useful?** A star helps other people find it. If you use a number, a figure or code, please cite it: GitHub shows "Cite this repository" on the right.
+
 ## Licence
 
 Original project code is available under the [MIT License](LICENSE), copyright Rajat Kumar. This does not grant rights to the referenced source or third-party dependencies, which retain their own terms.
