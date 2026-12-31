@@ -8,6 +8,8 @@
 
 **[Watch how it works in three steps](https://errajat060.github.io/energy-modelling-projects/#watch-offshore-wind-hydrogen-water)** · [Interactive hub with all projects and case studies](https://errajat060.github.io/energy-modelling-projects/hub/)
 
+**Read this study on one page:** [English](https://errajat060.github.io/offshore-wind-hydrogen-water/) · [Deutsch](https://errajat060.github.io/offshore-wind-hydrogen-water/de/) · [Italiano](https://errajat060.github.io/offshore-wind-hydrogen-water/it/). The page can also read itself aloud.
+
 **A new small model on this topic:** [What can hydrogen do with wind power that the cable cannot carry?](https://errajat060.github.io/energy-modelling-projects/hub/#study-wind) A first estimate with sliders, code and limits.
 
 [![Tests](https://github.com/errajat060/offshore-wind-hydrogen-water/actions/workflows/tests.yml/badge.svg)](https://github.com/errajat060/offshore-wind-hydrogen-water/actions/workflows/tests.yml)

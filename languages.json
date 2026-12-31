@@ -1,0 +1,274 @@
+{
+ "# MW, # kg of hydrogen per MWh": [
+  "# MW, # kg Wasserstoff pro MWh",
+  "# MW, # kg di idrogeno per MWh"
+ ],
+ "# kg of hydrogen in four hours": [
+  "# kg Wasserstoff in vier Stunden",
+  "# kg di idrogeno in quattro ore"
+ ],
+ "# m³ per kg": [
+  "# m³ pro kg",
+  "# m³ per kg"
+ ],
+ "# m³, empty at the start": [
+  "# m³, am Anfang leer",
+  "# m³, vuoto all'inizio"
+ ],
+ "# m³/h, # kWh per m³": [
+  "# m³/h, # kWh pro m³",
+  "# m³/h, # kWh per m³"
+ ],
+ "#, #, # and # MW, one hour each": [
+  "#, #, # und # MW, je eine Stunde",
+  "#, #, # e # MW, un'ora ciascuno"
+ ],
+ ", M.Sc. student in Power Engineering, BTU Cottbus-Senftenberg. I built this small model to learn the topic. The inputs are made up and I have not checked it against measurements.": [
+  ", Masterstudium Power Engineering, BTU Cottbus-Senftenberg. Ich habe dieses kleine Modell gebaut, um das Thema zu lernen. Die Eingaben sind erfunden und ich habe es nicht mit Messungen verglichen.",
+  ", studi magistrali in Power Engineering, BTU Cottbus-Senftenberg. Ho costruito questo piccolo modello per imparare l'argomento. I dati sono inventati e non l'ho confrontato con misure."
+ ],
+ "A tank helps when desalination is small": [
+  "Ein Tank hilft, wenn die Entsalzung klein ist",
+  "Un serbatoio aiuta quando la dissalazione è piccola"
+ ],
+ "Alejandro Aranda Marquez": [
+  "=",
+  "="
+ ],
+ "All projects and case studies": [
+  "Alle Projekte und Fallstudien",
+  "Tutti i progetti e casi di studio"
+ ],
+ "All results in #D": [
+  "Alle Ergebnisse in #D",
+  "Tutti i risultati in #D"
+ ],
+ "An electrolyzer at sea needs power and pure water. The water has to be made from seawater first, and that takes power too. My model decides hour by hour how to share the wind.": [
+  "Ein Elektrolyseur auf See braucht Strom und reines Wasser. Das Wasser muss erst aus Meerwasser gemacht werden, und auch das braucht Strom. Mein Modell entscheidet Stunde für Stunde, wie der Wind aufgeteilt wird.",
+  "Un elettrolizzatore in mare ha bisogno di elettricità e acqua pura. L'acqua va prima ricavata dal mare, e anche questo richiede elettricità. Il mio modello decide ora per ora come dividere il vento."
+ ],
+ "By": [
+  "Von",
+  "Di"
+ ],
+ "Can an offshore wind plant make hydrogen and its own water?": [
+  "Kann eine Windanlage auf See Wasserstoff und ihr eigenes Wasser machen?",
+  "Un impianto eolico in mare può produrre idrogeno e la propria acqua?"
+ ],
+ "Charts": [
+  "Kurven",
+  "Grafici"
+ ],
+ "Choose the size of the desalination unit and the water tank. The optimizer finds the best plan for every combination.": [
+  "Wählen Sie die Größe der Entsalzung und des Wassertanks. Der Optimierer findet für jede Kombination den besten Plan.",
+  "Scegliete la dimensione del dissalatore e del serbatoio d'acqua. L'ottimizzatore trova il piano migliore per ogni combinazione."
+ ],
+ "Code and references": [
+  "Code und Quellen",
+  "Codice e fonti"
+ ],
+ "Desalination": [
+  "Entsalzung",
+  "Dissalazione"
+ ],
+ "Desalination capacity": [
+  "Leistung der Entsalzung",
+  "Capacità di dissalazione"
+ ],
+ "Desalination capacity, m³/h": [
+  "Leistung der Entsalzung, m³/h",
+  "Capacità di dissalazione, m³/h"
+ ],
+ "Electrolyzer": [
+  "Elektrolyseur",
+  "Elettrolizzatore"
+ ],
+ "Four hours of wind make # kg of hydrogen": [
+  "Vier Stunden Wind ergeben # kg Wasserstoff",
+  "Quattro ore di vento danno # kg di idrogeno"
+ ],
+ "Good to know": [
+  "Hinweise",
+  "Note"
+ ],
+ "Guess first: which needs more of the wind power: the electrolyzer or the desalination?": [
+  "Raten Sie zuerst: Was braucht mehr vom Windstrom: der Elektrolyseur oder die Entsalzung?",
+  "Provate a indovinare: chi usa più energia eolica: l'elettrolizzatore o la dissalazione?"
+ ],
+ "Hour #": [
+  "Stunde #",
+  "Ora #"
+ ],
+ "Hydrogen in four hours, kg": [
+  "Wasserstoff in vier Stunden, kg",
+  "Idrogeno in quattro ore, kg"
+ ],
+ "Hydrogen, kg": [
+  "Wasserstoff, kg",
+  "Idrogeno, kg"
+ ],
+ "I made this on my own, outside my courses. Nobody has peer reviewed it and it is not a university publication, so please do not use it for design or investment decisions.": [
+  "Ich habe das selbstständig gemacht, außerhalb meiner Kurse. Es ist nicht von Fachleuten begutachtet und keine Veröffentlichung der Universität. Bitte nutzen Sie es nicht für Planung oder Investitionen.",
+  "L'ho fatto da solo, fuori dai miei corsi. Non ha avuto una revisione tra pari e non è una pubblicazione universitaria. Per favore non usatelo per progetti o investimenti."
+ ],
+ "In hour # the plant makes more water than it needs and stores the rest. In the weak hour # desalination stops, and the electrolyzer uses the stored water. The solver found this plan, but other plans can give the same amount of hydrogen.": [
+  "In Stunde # macht die Anlage mehr Wasser, als sie braucht, und speichert den Rest. In der schwachen Stunde # stoppt die Entsalzung, und der Elektrolyseur nutzt das gespeicherte Wasser. Der Solver hat diesen Plan gefunden, aber andere Pläne können gleich viel Wasserstoff ergeben.",
+  "Nell'ora # l'impianto produce più acqua del necessario e conserva il resto. Nell'ora debole # la dissalazione si ferma e l'elettrolizzatore usa l'acqua conservata. Il solver ha trovato questo piano, ma altri piani possono dare la stessa quantità di idrogeno."
+ ],
+ "In the tank at the end": [
+  "Am Ende im Tank",
+  "Nel serbatoio alla fine"
+ ],
+ "Input": [
+  "Eingabe",
+  "Dato"
+ ],
+ "Input values and where they come from": [
+  "Eingabewerte und ihre Quellen",
+  "Dati di ingresso e fonti"
+ ],
+ "LinkedIn": [
+  "=",
+  "="
+ ],
+ "MW": [
+  "=",
+  "="
+ ],
+ "ORCID": [
+  "=",
+  "="
+ ],
+ "Only four hours are modelled. Costs, start-up, minimum load, brine disposal, hydrogen compression and storage are missing.": [
+  "Nur vier Stunden sind modelliert. Kosten, Anfahren, Mindestlast, Entsorgung der Sole, Verdichtung und Speicherung des Wasserstoffs fehlen.",
+  "Sono modellate solo quattro ore. Mancano costi, avviamento, carico minimo, smaltimento della salamoia, compressione e stoccaggio dell'idrogeno."
+ ],
+ "Parts of this page": [
+  "Teile dieser Seite",
+  "Parti di questa pagina"
+ ],
+ "Play again": [
+  "Noch einmal",
+  "Ripeti"
+ ],
+ "Prices": [
+  "Preise",
+  "Prezzi"
+ ],
+ "Programs": [
+  "Programme",
+  "Programmi"
+ ],
+ "Rajat Kumar": [
+  "=",
+  "="
+ ],
+ "Requirements Evaluation for the Implementation of Offshore Electrolysers in Green Hydrogen Production: An Approach for the Marine Industry": [
+  "=",
+  "="
+ ],
+ "ResearchGate": [
+  "=",
+  "="
+ ],
+ "Source": [
+  "Quelle",
+  "Fonte"
+ ],
+ "Sources": [
+  "Quellen",
+  "Fonti"
+ ],
+ "Text, figures and code: MIT licence.": [
+  "Text, Bilder und Code: MIT-Lizenz.",
+  "Testo, figure e codice: licenza MIT."
+ ],
+ "Thank you to the author. I took only the topic from this work. The model, the numbers and the text here are my own.": [
+  "Danke an die Autorin oder den Autor. Ich habe aus dieser Arbeit nur das Thema übernommen. Modell, Zahlen und Text hier sind von mir.",
+  "Grazie all'autore o all'autrice. Da questo lavoro ho preso solo il tema. Il modello, i numeri e il testo qui sono miei."
+ ],
+ "The electrolyzer can use # MW at most. In the windy hours # and # a total of # MWh stays unused, because the electrolyzer is already full.": [
+  "Der Elektrolyseur kann höchstens # MW nutzen. In den windigen Stunden # und # bleiben zusammen # MWh ungenutzt, weil der Elektrolyseur schon voll läuft.",
+  "L'elettrolizzatore può usare al massimo # MW. Nelle ore ventose # e # restano inutilizzati in tutto # MWh, perché l'elettrolizzatore è già al massimo."
+ ],
+ "The electrolyzer. In the first hour it takes # of the # MW. Desalination needs very little, but without water nothing runs.": [
+  "Der Elektrolyseur. In der ersten Stunde nimmt er # von # MW. Die Entsalzung braucht sehr wenig, aber ohne Wasser läuft nichts.",
+  "L'elettrolizzatore. Nella prima ora prende # dei # MW. La dissalazione richiede pochissimo, ma senza acqua non funziona nulla."
+ ],
+ "This surface shows all slider settings at once. You can drag it around. The orange point is your current setting.": [
+  "Diese Fläche zeigt alle Einstellungen der Regler auf einmal. Zum Drehen ziehen. Der orange Punkt ist Ihre aktuelle Einstellung.",
+  "Questa superficie mostra tutte le posizioni dei cursori insieme. Potete ruotarla trascinandola. Il punto arancione è la vostra scelta attuale."
+ ],
+ "Try it": [
+  "Testen",
+  "Provate"
+ ],
+ "Try it yourself": [
+  "Probieren Sie es aus",
+  "Provate voi"
+ ],
+ "Turn once": [
+  "Einmal drehen",
+  "Ruota una volta"
+ ],
+ "Université de Liège and Universidad Politécnica de Madrid, #": [
+  "Université de Liège und Universidad Politécnica de Madrid, #",
+  "Université de Liège e Universidad Politécnica de Madrid, #"
+ ],
+ "Unused wind": [
+  "Ungenutzter Wind",
+  "Vento non usato"
+ ],
+ "Value": [
+  "Wert",
+  "Valore"
+ ],
+ "Water for hydrogen": [
+  "Wasser für Wasserstoff",
+  "Acqua per l'idrogeno"
+ ],
+ "Water is made when wind is plentiful": [
+  "Wasser entsteht, wenn viel Wind weht",
+  "L'acqua si produce quando c'è molto vento"
+ ],
+ "Water made": [
+  "Erzeugtes Wasser",
+  "Acqua prodotta"
+ ],
+ "Water tank": [
+  "Wassertank",
+  "Serbatoio d'acqua"
+ ],
+ "What the model leaves out": [
+  "Was im Modell fehlt",
+  "Che cosa manca nel modello"
+ ],
+ "Whose work inspired this": [
+  "Welche Arbeit mich angeregt hat",
+  "Il lavoro che mi ha ispirato"
+ ],
+ "Wind": [
+  "Wind",
+  "Vento"
+ ],
+ "Wind power": [
+  "Windleistung",
+  "Potenza eolica"
+ ],
+ "With a # m³ tank": [
+  "Mit Tank von # m³",
+  "Con serbatoio da # m³"
+ ],
+ "With a desalination unit of # m³/h the plant makes # kg without a tank and # kg with a # m³ tank. With a large unit the tank hardly matters.": [
+  "Mit einer Entsalzung von # m³/h macht die Anlage # kg ohne Tank und # kg mit einem Tank von # m³. Bei einer großen Entsalzung ist der Tank kaum wichtig.",
+  "Con un dissalatore da # m³/h l'impianto produce # kg senza serbatoio e # kg con un serbatoio da # m³. Con un dissalatore grande il serbatoio conta poco."
+ ],
+ "Without a tank": [
+  "Ohne Tank",
+  "Senza serbatoio"
+ ],
+ "own assumption": [
+  "eigene Annahme",
+  "ipotesi propria"
+ ]
+}
