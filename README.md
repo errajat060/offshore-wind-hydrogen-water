@@ -79,7 +79,7 @@ The optimization uses SciPy's `linprog(method="highs")`, appropriate for this co
 
 The files in `matlab/` call the **same Python/SciPy HiGHS model** through MATLAB's Python interface. This is an integration example, not an independent MATLAB implementation or an independent solver validation. It requires a MATLAB-compatible Python environment with this project's dependencies installed. Select that environment with `pyenv` before Python is loaded if MATLAB does not choose it automatically. All nine fields in `matlab/run_example.m`, including initial inventory, are required by the MATLAB wrapper; Python checks the inputs.
 
-On the tested Mac, from the project root:
+From the project root:
 
 ```bash
 OMP_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 MKL_NUM_THREADS=1 \
@@ -114,7 +114,10 @@ The institutional record was consulted for attribution and broad subject matter 
 
 ### Software acknowledgments
 
-The model and tests were run on macOS 27.3 with the following tools:
+<details>
+<summary>Show the software and versions</summary>
+
+The model and tests were run with the following tools:
 
 | Software | Role | Verified version |
 |---|---|---|
@@ -128,6 +131,8 @@ The model and tests were run on macOS 27.3 with the following tools:
 | [GitHub Copilot](https://github.com/features/copilot) | AI assistance in drafting the code and documentation | Not recorded |
 
 These are acknowledgments of tools, not claims that their maintainers contributed to this project. Third-party software remains subject to its own licenses.
+
+</details>
 
 ## Limits
 
