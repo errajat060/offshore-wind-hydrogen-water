@@ -150,6 +150,7 @@ These are acknowledgments of tools, not claims that their maintainers contribute
 <!-- related -->
 ## Related projects
 
+- [What can a factory do with surplus wind power?](https://github.com/errajat060/offshore-wind-surplus-steam)
 - [Where should electrolyzers stand if a power line is full?](https://github.com/errajat060/electrolyzers-power-grid-congestion)
 - [How much wind does green hydrogen need, matched by the month or by the hour?](https://github.com/errajat060/green-hydrogen-hourly-matching)
 - [One large electrolyzer or many small blocks on wind power?](https://github.com/errajat060/electrolyzer-blocks-wind-following)
